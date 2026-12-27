@@ -1,0 +1,161 @@
+body {
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  color: #121316;
+  background: #f3f3f3c6;
+  margin: 0;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+  margin: 0 0 .75em;
+}
+
+p {
+  font-size: 1.125rem;
+  line-height: 1.7;
+  margin: 0 0 1.5em;
+}
+
+a {
+  color: #cc2626;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+h1 {
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+}
+
+h2 {
+  font-size: 2rem;
+}
+
+header.hero,
+main,
+footer.site-footer,
+section {
+  padding: 16px;
+}
+
+.hero {
+  text-align: center;
+  padding: 80px 24px;
+  background: #f1f8f5;
+  color: #0f172a;
+}
+
+.hero .subhead {
+  color: #475569;
+  font-size: 1.125rem;
+  margin: 12px 0 24px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 18px;
+  border-radius: 999px;
+}
+
+.btn-primary {
+  background: #5500ff;
+  color: #fff;
+}
+
+.features {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  padding: 40px 20px;
+}
+
+.features article {
+  background: #7ba4cb;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.06);
+  border: 1px solid #fd1111;
+}
+
+.logos {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  justify-content: center;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.logos img {
+  height: 28px;
+  opacity: .8;
+}
+
+section.project {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  padding: 40px 20px;
+}
+
+.plan {
+  background: #78f69e;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 1px 0 rgba(234, 234, 238, 0.06);
+  border: 1px solid #0d1014;
+  text-align: center;
+}
+
+.plan .project {
+  font-size: 2rem;
+  margin: 8px 0 16px;
+}
+
+.plan.featured {
+  outline: 2px solid #2f5c59;
+}
+
+@media (min-width: 960px) {
+  .hero {
+    padding: 100px 20px;
+  }
+
+  .features,
+  section.project {
+    gap: 32px;
+  }
+}
+
+.floating-sticker {
+
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  z-index: 1000;
+  width: 120px;
+  filter:
+    drop-shadow(2px 0 0 white) drop-shadow(-2px 0 0 white) drop-shadow(0 2px 0 white) drop-shadow(0 -2px 0 white) drop-shadow(0 8px 12px rgba(0, 0, 0, 0.25));
+
+  animation: float 3s ease-in-out infinite;
+
+  user-select: auto;
+  pointer-events: none;
+}
+
+@keyframes float {
+
+  0%,
+  100% {
+    transform: translateY(0px) rotate(-4deg);
+  }
+
+  50% {
+    transform: translateY(-12px) rotate(4deg);
+  }
+}
